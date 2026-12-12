@@ -10,9 +10,9 @@ import os
 import sys
 
 TEXT = (
-    "\u2605\u2606\u2606\u2606\u2606 2:14am, eaten over the sink to dodge "
-    "washing a bowl, phone dying at 4%, alarm for 6:30. Terrible host. "
-    "Still, I'm the only three-minute plan he's finished all week."
+    "\u2605\u2606\u2606\u2606\u2606 Opened my seasoning with his teeth "
+    "at 2:14, ate me over the sink to dodge a bowl, then set a 6:30 alarm. "
+    "Awful host\u2014yet I'm the only 3-minute plan he's finished all week."
 )
 
 MAX_CHARS = 199
